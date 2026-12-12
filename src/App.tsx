@@ -783,7 +783,7 @@ export default function App() {
             </div>
 
             <p className="mt-8 max-w-measure text-base font-light text-ink-300">
-              I lead 3D generation research at <strong className="font-medium text-ink-100">Tencent Hunyuan</strong>.
+              I’m doing 3D generation research at <strong className="font-medium text-ink-100">Tencent Hunyuan</strong>.
               As first author of{' '}
               <a href="https://github.com/Tencent-Hunyuan/Hunyuan3D-1" target="_blank" rel="noopener" className="link-underline font-normal text-accent">
                 Hunyuan3D 1.0

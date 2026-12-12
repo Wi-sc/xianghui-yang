@@ -96,7 +96,7 @@ export const experience: { year: string; role: string; org: string; detail: stri
     year: '2024 — now',
     role: 'Senior Research Scientist',
     org: 'Tencent Hunyuan',
-    detail: 'First author of Hunyuan3D 1.0. I work on distributed training, 3D VAEs and evaluation of generated assets.',
+    detail: 'Research on 3D content generation. First author & core contributor of the Hunyuan3D series.',
   },
   {
     year: '2023',
@@ -366,12 +366,12 @@ export const stats: { label: string; value: string }[] = [
 ]
 
 export const news: { date: string; text: string }[] = [
-  { date: '2026.12', text: 'Research spotlight — free-viewpoint object reconstruction with generative models (IEEE TMM).' },
-  { date: '2026.08', text: 'Beyond Global Latents introduces a chunk-based sparse grid VAE for scalable 3D modeling.' },
-  { date: '2026.06', text: 'ArtLLM at CVPR 2026 — generating articulated 3D assets for simulation.' },
   { date: '2026.02', text: 'HY3D-Bench released — a benchmark for 3D asset generation.' },
-  { date: '2025.07', text: 'HunyuanWorld 1.0 — generating immersive, explorable 3D worlds.' },
-  { date: '2025.06', text: 'Hunyuan3D 2.1 and 2.5 technical reports cover PBR materials and detailed geometry.' },
+  { date: '2025.05', text: 'Hunyuan3D 2.5 released — towards ultimate 3D details.' },
+  { date: '2025.05', text: 'Hunyuan3D 2.1 ships with production-ready PBR materials.' },
+  { date: '2025.04', text: 'HunyuanWorld 1.0 — generating immersive, explorable 3D worlds.' },
+  { date: '2025.01', text: 'Hunyuan3D 2.0 released — scaling 3D generation to new heights.' },
+  { date: '2024.11', text: 'Hunyuan3D 1.0 — the first open text & image-to-3D generation system.' },
 ]
 
 export const techStack: string[] = [
