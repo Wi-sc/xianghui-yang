@@ -4,6 +4,11 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
+    "cv": "node scripts/cv.mjs build",
+    "cv:all": "node scripts/cv.mjs all",
+    "cv:zip": "node scripts/cv.mjs zip",
+    "cv:preview": "node scripts/cv.mjs preview",
+    "cv:sync": "node scripts/cv.mjs sync",
     "dev": "vite",
     "build": "tsc && vite build",
     "preview": "vite preview"

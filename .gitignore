@@ -21,3 +21,7 @@ pnpm-debug.log*
 
 # local tooling scratch
 .playwright-cli/
+
+# CV source material
+CV/
+CV.zip

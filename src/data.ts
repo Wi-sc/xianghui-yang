@@ -13,6 +13,8 @@ export const profile = {
   title: 'Senior Research Scientist',
   affiliation: 'Tencent Hunyuan',
   tagline: 'Turning pixels and words into high-fidelity 3D worlds.',
+  citations: '1,585',
+  scholarDate: 'Dec 2026',
   email: 'yangxhui6@gmail.com',
   // 512px WebP is the real payload (~15 KB); the 1024px PNG stays as a
   // fallback for the handful of engines without WebP support (~1.2 MB).
@@ -55,14 +57,14 @@ export const research: { title: string; desc: string; tag: string }[] = [
     tag: 'TEX',
   },
   {
-    title: 'Diffusion Models',
-    desc: 'Flow- and diffusion-based generative transformers, multi-view consistency, and fast vecset diffusion for shapes.',
+    title: 'Scaling 3D Diffusion',
+    desc: 'I train billion-parameter diffusion transformers across GPU clusters and study how sparse-grid VAEs can represent fine geometry with fewer tokens.',
     tag: 'DIFF',
   },
   {
-    title: 'Foundation & Multimodal',
-    desc: 'Large-scale multimodal learning bridging language, images, and 3D geometry for controllable content creation.',
-    tag: 'FND',
+    title: 'Interactive 3D Worlds',
+    desc: 'HunyuanWorld generates explorable scenes from images or text. ArtLLM models parts and joints so objects can move in simulation.',
+    tag: 'SIM',
   },
 ]
 
@@ -94,7 +96,7 @@ export const experience: { year: string; role: string; org: string; detail: stri
     year: '2024 — now',
     role: 'Senior Research Scientist',
     org: 'Tencent Hunyuan',
-    detail: 'Leading research on 3D content generation. First author & core contributor of the Hunyuan3D series.',
+    detail: 'First author of Hunyuan3D 1.0. I work on distributed training, 3D VAEs and evaluation of generated assets.',
   },
   {
     year: '2023',
@@ -119,7 +121,27 @@ const ME = 'Xianghui Yang'
 
 export const papers: Paper[] = [
   {
-    title: 'HY3D-Bench: A Benchmark for Generation of 3D Assets',
+    title: 'Unleashing Generative Models for Free-Viewpoint Object Reconstruction',
+    authors: 'Kunhong Li, Huiwen Shi, Hongyu Yan, Kaiyi Zhang, Ye Zhang, Haolin Liu, ' + ME + ', Xintong Han, Chunchao Guo, Yulan Guo',
+    venue: 'IEEE TMM',
+    year: 2026,
+    type: 'journal',
+    tags: ['reconstruction'],
+    highlight: true,
+    links: [{ label: 'doi', href: 'https://doi.org/10.1109/TMM.2026.3753799' }],
+  },
+  {
+    title: 'Beyond Global Latents: Chunk-Based Sparse Grid VAE for Scalable 3D Modeling',
+    authors: 'Kaiyi Zhang, Zhihao Liang, Haolin Liu, Qingxiang Lin, Zeqiang Lai, Yunfei Zhao, Bowen Zhang, ' + ME + ', Zibo Zhao, Chunchao Guo, Long Quan',
+    venue: 'Preprint',
+    year: 2026,
+    type: 'preprint',
+    tags: ['3D VAE'],
+    highlight: true,
+    links: [{ label: 'pdf', href: 'https://arxiv.org/abs/2608.02016' }],
+  },
+  {
+    title: 'HY3D-Bench: Generation of 3D Assets',
     authors: 'HY3D Team, ' + ME,
     venue: 'Preprint',
     year: 2026,
@@ -181,8 +203,9 @@ export const papers: Paper[] = [
   {
     title: 'ArtLLM: Generating Articulated Assets via 3D LLM',
     authors: 'Penghao Wang, Siyuan Xie, Hongyu Yan, ' + ME + ', Jingwei Huang, Chunchao Guo, Jiayuan Gu',
-    venue: 'CVPR 2025',
-    year: 2025,
+    venue: 'CVPR 2026',
+    highlight: true,
+    year: 2026,
     type: 'conference',
     tags: [],
     links: [{ label: 'pdf', href: 'https://arxiv.org/abs/2603.01142' }],
@@ -311,7 +334,7 @@ export const papers: Paper[] = [
     highlight: true,
   },
   {
-    title: 'ZeroMesh: Zero-shot Single-view 3D Mesh Reconstruction',
+    title: 'Single-View 3D Mesh Reconstruction for Seen and Unseen Categories',
     authors: ME + ', Guosheng Lin, Luping Zhou',
     venue: 'IEEE TIP',
     year: 2023,
@@ -336,18 +359,19 @@ export const stats: { label: string; value: string }[] = [
   { label: 'role', value: 'Sr. Research Scientist' },
   { label: 'org', value: 'Tencent Hunyuan' },
   { label: 'papers', value: String(papers.length) },
-  { label: 'citations', value: '1000+' },
+  { label: 'citations', value: `${profile.citations} · ${profile.scholarDate}` },
+  { label: 'h / i10', value: '17 / 21' },
   { label: 'focus', value: '3D Generation' },
   { label: 'now', value: 'scaling Hunyuan3D' },
 ]
 
 export const news: { date: string; text: string }[] = [
+  { date: '2026.12', text: 'Research spotlight — free-viewpoint object reconstruction with generative models (IEEE TMM).' },
+  { date: '2026.08', text: 'Beyond Global Latents introduces a chunk-based sparse grid VAE for scalable 3D modeling.' },
+  { date: '2026.06', text: 'ArtLLM at CVPR 2026 — generating articulated 3D assets for simulation.' },
   { date: '2026.02', text: 'HY3D-Bench released — a benchmark for 3D asset generation.' },
-  { date: '2025.05', text: 'Hunyuan3D 2.5 released — towards ultimate 3D details.' },
-  { date: '2025.05', text: 'Hunyuan3D 2.1 ships with production-ready PBR materials.' },
-  { date: '2025.04', text: 'HunyuanWorld 1.0 — generating immersive, explorable 3D worlds.' },
-  { date: '2025.01', text: 'Hunyuan3D 2.0 released — scaling 3D generation to new heights.' },
-  { date: '2024.11', text: 'Hunyuan3D 1.0 — the first open text & image-to-3D generation system.' },
+  { date: '2025.07', text: 'HunyuanWorld 1.0 — generating immersive, explorable 3D worlds.' },
+  { date: '2025.06', text: 'Hunyuan3D 2.1 and 2.5 technical reports cover PBR materials and detailed geometry.' },
 ]
 
 export const techStack: string[] = [

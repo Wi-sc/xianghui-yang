@@ -783,17 +783,13 @@ export default function App() {
             </div>
 
             <p className="mt-8 max-w-measure text-base font-light text-ink-300">
-              I am a Senior Research Scientist at <strong className="font-medium text-ink-100">Tencent</strong>, where I lead
-              research on 3D content generation. I am the <strong className="font-medium text-ink-100">first author and core
-              contributor</strong> of the{' '}
-              <a href="http://3d-models.hunyuan.tencent.com/" target="_blank" rel="noopener" className="link-underline font-normal text-accent">
-                Hunyuan3D
-              </a>{' '}
-              series — Tencent’s flagship 3D generation system with{' '}
-              <strong className="font-medium text-ink-100">1000+ citations</strong>. I earned my Ph.D. from{' '}
-              <span className="text-ink-200">The University of Sydney</span> and my B.Sc. in Physics from{' '}
-              <span className="text-ink-200">Nanjing University</span>. I care about building 3D systems that are both
-              geometrically principled and production-ready.
+              I lead 3D generation research at <strong className="font-medium text-ink-100">Tencent Hunyuan</strong>.
+              As first author of{' '}
+              <a href="https://github.com/Tencent-Hunyuan/Hunyuan3D-1" target="_blank" rel="noopener" className="link-underline font-normal text-accent">
+                Hunyuan3D 1.0
+              </a>, I worked on generating textured objects from a single image or a text prompt.
+              My research spans billion-parameter diffusion transformers, compact 3D representations
+              and the evaluation of generated assets. I also work on interactive scenes and articulated objects for simulation.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3 font-mono text-xs">

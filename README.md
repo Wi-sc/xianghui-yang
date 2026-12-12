@@ -96,3 +96,31 @@ layout to update your CV.
 - Replace `public/matri_profile.png` with your photo, then run `node scripts/ascii.mjs` to
   regenerate the ASCII portrait.
 - Replace `public/CV.pdf` with your CV.
+
+## Local CV workflow (Windows)
+
+Run these commands from the repository root with Node.js, Git and TeX Live
+(including latexmk, LuaLaTeX and Biber) on PATH. The private CV directory is
+ignored by Git. Keep its sources backed up separately.
+
+- `npm run cv` builds CV/main.pdf and updates public/CV.pdf for the website.
+- `npm run cv:all` also builds CV/main_details.pdf.
+- `npm run cv:zip` packages the active sources into CV/CV-overleaf.zip using Windows tar.
+  Choose main.tex and LuaLaTeX when importing it as a new Overleaf project.
+- `npm run build` builds the website locally. None of these commands deploy it.
+
+### Optional Overleaf Git sync
+
+Copy the HTTPS Git URL from Integrations > Git in the Overleaf project.
+Use the Git username `git` and an Overleaf Git authentication token when prompted.
+Never put a token in the URL. The project needs [Git integration](https://docs.overleaf.com/integrations-and-add-ons/git-integration-and-github-synchronization/git-integration).
+
+1. Run `npm run cv:preview -- https://git@git.overleaf.com/PROJECT_ID` with the actual URL.
+2. Review the cloud-to-local diff and manually incorporate any online edits into CV/.
+3. Run `npm run cv:sync` to replace matching source files on Overleaf. Repeat this command after local edits.
+
+Sync is one-way. It stops when the remote head changes. Run `npm run cv:preview`
+to inspect changes before reconciling and syncing again. Preview records the
+reviewed remote revision. The script keeps Git state in CV/.overleaf.git and
+preserves cloud-only files. Update the sources list in scripts/cv.mjs when adding
+new dependencies such as images. Only the active text sources are included today.
